@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">TSDMH_7S21_252_HCAP1P3</string>
+    <string name="p1t1">Pantalla de Operaciones</string>
+    <string name="suma">+</string>
+    <string name="resta">-</string>
+    <string name="multiplicar">*</string>
+    <string name="dividir">/</string>
+    <string name="cubo">n^2</string>
+    <string name="potencia">n</string>
+    <string name="raiz">√</string>
+
+    <string name="su">suma</string>
+    <string name="p2lbl1">Ingresa Datos</string>
+    <string name="p2h1">Ingresa numero </string>
+    <string name="p2h2">Ingresa numero</string>
+    <string name="suma2">+</string>
+    <string name="re">resultado</string>
+
+
+    <string name="r">resta</string>
+    <string name="p3lbl1">Ingresa Datos</string>
+    <string name="p3h1">Ingresa numero </string>
+    <string name="p3h2">Ingresa numero</string>
+    <string name="resta2">-</string>
+
+    <string name="m">multiplicar</string>
+    <string name="p4lbl1">Ingresa Datos</string>
+    <string name="p4h1">Ingresa numero </string>
+    <string name="p4h2">Ingresa numero</string>
+    <string name="mul">*</string>
+
+    <string name="d">dividir</string>
+    <string name="p5lbl1">Ingresa Datos</string>
+    <string name="p5h1">Ingresa numero </string>
+    <string name="p5h2">Ingresa numero</string>
+    <string name="div">/</string>
+
+    <string name="c">Cubo</string>
+    <string name="p6lbl1">Ingresa Datos</string>
+    <string name="p6h1">Ingresa numero </string>
+    <string name="p6h2">Ingresa numero</string>
+    <string name="cubo2">n^2</string>
+
+    <string name="n">Potencia</string>
+    <string name="p7lbl1">Ingresa Datos</string>
+    <string name="p7h1">Ingresa numero </string>
+    <string name="p7h2">Ingresa numero</string>
+    <string name="poo">n</string>
+
+
+    <string name="ra">Raiz</string>
+    <string name="p8lbl1">Ingresa Datos</string>
+    <string name="p8h1">Ingresa numero </string>
+    <string name="p8h2">Ingresa numero</string>
+    <string name="raa">√</string>
+</resources>
